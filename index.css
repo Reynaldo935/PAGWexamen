@@ -1,0 +1,43 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+background: url('fullstack.jpg') no-repeat center center fixed;
+    background-size: cover;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #0056a6;
+}
+
+/* Contenedor de filas */
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* espacio entre filas */
+}
+
+/* Cada fila con su iframe */
+.fila {
+  width: 100%;
+  height: 350px; /* puedes cambiar la altura según tu necesidad */
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+}
+
+.fila iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}

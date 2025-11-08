@@ -1,0 +1,67 @@
+body {
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 10px;
+}
+
+.container {
+    position: relative;
+    height: 180px;
+    border: 1px dashed #e74c3c;
+    padding: 10px;
+}
+
+/* IMAGEN A LA IZQUIERDA */
+.image {
+    position: absolute;
+    top: 20px;
+    left: 20px;  /* Cambiado de right a left */
+    width: 120px;
+    height: 80px;
+    border: 2px solid #e74c3c;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+/* FORMULARIO EN EL CENTRO */
+form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fadbd8;
+    padding: 10px;
+    border-radius: 5px;
+    width: 200px;
+    text-align: center;
+}
+
+input[type="email"] {
+    width: 150px;
+    padding: 5px;
+    margin-bottom: 5px;
+    border: 1px solid #e74c3c;
+    border-radius: 3px;
+}
+
+input[type="submit"] {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* PÁRRAFO A LA DERECHA */
+.text {
+    position: absolute;
+    width: 40%;
+    text-align: justify;
+    top: 20px;
+    right: 20px;  /* Posicionado a la derecha */
+    margin: 0;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 5px;
+}

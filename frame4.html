@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propiedades CSS en Full Stack</title>
+    <link rel="stylesheet" href="frame4.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Propiedades CSS Esenciales en Desarrollo Full Stack</h1>
+            <p>Domina display, overflow, visibility y z-index para crear interfaces profesionales</p>
+        </header>
+
+        <!-- PROPIEDAD DISPLAY -->
+        <section class="property-card">
+            <div class="property-header display-header">
+                <h2>Propiedad: display</h2>
+                <div class="property-icon">📱</div>
+            </div>
+            <div class="property-content">
+                <div class="examples">
+                    <div class="example-item display-block">Block</div>
+                    <div class="example-item display-inline">Inline</div>
+                    <div class="example-item display-inline-block">Inline-Block</div>
+                    <div class="example-item display-flex">Flex</div>
+                    <div class="example-item display-none">None (oculto)</div>
+                </div>
+                <div class="fullstack-info">
+                    <h3>Importancia en Full Stack:</h3>
+                    <p>La propiedad <strong>display</strong> es fundamental para crear layouts responsivos. En el desarrollo frontend, controla cómo se comportan los elementos en diferentes dispositivos. Los frameworks modernos como Bootstrap y Tailwind CSS se basan en display: flex para sus sistemas de grid, permitiendo crear interfaces adaptables con menos código.</p>
+                    <div class="code-example">
+                        <code>
+/* Ejemplo de grid responsivo con Flexbox */<br>
+.container {<br>
+&nbsp;&nbsp;display: flex;<br>
+&nbsp;&nbsp;flex-wrap: wrap;<br>
+&nbsp;&nbsp;justify-content: space-between;<br>
+}
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROPIEDAD OVERFLOW -->
+        <section class="property-card">
+            <div class="property-header overflow-header">
+                <h2>Propiedad: overflow</h2>
+                <div class="property-icon">📊</div>
+            </div>
+            <div class="property-content">
+                <div class="examples">
+                    <div class="example-item overflow-visible">
+                        <h4>Visible</h4>
+                        <p>Contenido que se desborda del contenedor y es visible fuera de él</p>
+                    </div>
+                    <div class="example-item overflow-hidden">
+                        <h4>Hidden</h4>
+                        <p>El contenido que no cabe se oculta completamente</p>
+                    </div>
+                    <div class="example-item overflow-scroll">
+                        <h4>Scroll</h4>
+                        <p>Barras de desplazamiento siempre visibles</p>
+                    </div>
+                    <div class="example-item overflow-auto">
+                        <h4>Auto</h4>
+                        <p>Barras de desplazamiento solo cuando es necesario</p>
+                    </div>
+                </div>
+                <div class="fullstack-info">
+                    <h3>Importancia en Full Stack:</h3>
+                    <p>El control del <strong>overflow</strong> es crucial en aplicaciones web modernas. En dashboards administrativos, tablas de datos y paneles de control, overflow: auto permite manejar grandes cantidades de información manteniendo la interfaz limpia. Los desarrolladores full stack deben dominar esta propiedad para crear experiencias de usuario fluidas.</p>
+                    <div class="code-example">
+                        <code>
+/* Contenedor para tablas de datos */<br>
+.data-table-container {<br>
+&nbsp;&nbsp;overflow-x: auto;<br>
+&nbsp;&nbsp;max-height: 400px;<br>
+&nbsp;&nbsp;overflow-y: scroll;<br>
+}
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROPIEDAD VISIBILITY -->
+        <section class="property-card">
+            <div class="property-header visibility-header">
+                <h2>Propiedad: visibility</h2>
+                <div class="property-icon">👁️</div>
+            </div>
+            <div class="property-content">
+                <div class="examples">
+                    <div class="example-item visibility-visible">
+                        <h4>Visible</h4>
+                        <p>Elemento completamente visible en la interfaz</p>
+                    </div>
+                    <div class="example-item visibility-hidden">
+                        <h4>Hidden</h4>
+                        <p>Elemento oculto pero mantiene su espacio en el layout</p>
+                    </div>
+                    <div class="example-item visibility-collapse">
+                        <h4>Collapse</h4>
+                        <p>Para tablas, elimina celdas pero mantiene la estructura</p>
+                    </div>
+                </div>
+                <div class="fullstack-info">
+                    <h3>Importancia en Full Stack:</h3>
+                    <p>La propiedad <strong>visibility</strong> es esencial para interfaces dinámicas. A diferencia de display: none, visibility: hidden mantiene el espacio del elemento, lo que es crucial para animaciones y transiciones suaves. En aplicaciones React y Vue, esta propiedad se usa frecuentemente con estados booleanos para mostrar/ocultar elementos sin afectar el layout.</p>
+                    <div class="code-example">
+                        <code>
+/* Transición suave con visibility */<br>
+.modal {<br>
+&nbsp;&nbsp;visibility: hidden;<br>
+&nbsp;&nbsp;opacity: 0;<br>
+&nbsp;&nbsp;transition: opacity 0.3s, visibility 0.3s;<br>
+}<br>
+.modal.show {<br>
+&nbsp;&nbsp;visibility: visible;<br>
+&nbsp;&nbsp;opacity: 1;<br>
+}
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROPIEDAD Z-INDEX -->
+        <section class="property-card">
+            <div class="property-header zindex-header">
+                <h2>Propiedad: z-index</h2>
+                <div class="property-icon">📌</div>
+            </div>
+            <div class="property-content">
+                <div class="examples">
+                    <div class="z-index-demo">
+                        <div class="z-layer layer-1">Capa 1 (z-index: 1)</div>
+                        <div class="z-layer layer-2">Capa 2 (z-index: 2)</div>
+                        <div class="z-layer layer-3">Capa 3 (z-index: 3)</div>
+                        <div class="z-layer layer-4">Capa 4 (z-index: 4)</div>
+                    </div>
+                </div>
+                <div class="fullstack-info">
+                    <h3>Importancia en Full Stack:</h3>
+                    <p>El <strong>z-index</strong> es crítico para interfaces complejas con múltiples capas. Modales, menús desplegables, tooltips, notificaciones y sistemas de alertas dependen de un manejo adecuado del z-index. Los desarrolladores full stack deben entender el contexto de apilamiento y cómo los valores de z-index se relacionan entre elementos posicionados.</p>
+                    <div class="code-example">
+                        <code>
+/* Sistema de capas para una aplicación */<br>
+.modal-backdrop { z-index: 1000; }<br>
+.modal-content { z-index: 1050; }<br>
+.dropdown-menu { z-index: 1100; }<br>
+.tooltip { z-index: 1200; }<br>
+.notification { z-index: 1300; }
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
